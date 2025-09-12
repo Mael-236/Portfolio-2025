@@ -57,7 +57,7 @@ Définition du fond :
 --------------------
 */
 body {
-    background-image: linear-gradient(0deg, rgba(255, 255, 255, 0.95), rgba(125, 0, 180, 0.8));
+    background-image: linear-gradient(110deg, rgba(0, 0, 0, 0.95), rgba(125, 0, 180, 1));
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover; /*contain*/ 
@@ -76,9 +76,11 @@ Définition du fond du header :
 */
 
 .background-header {
-    background-image: url('../backgrounds/dots_background.jpeg');
+    background-image: url('../backgrounds/switzerland_night.jpg');
     background-position: center;
     background-repeat: no-repeat;
+    background-size: 100%;
+    height: 140px;
   }
 
 /*
@@ -114,7 +116,7 @@ Couleur des éléments de navigations :
 
 .dropdown-item {
     font-weight: bold;
-    color: rgb(0, 0, 0);
+    color: black;
 }
 
 .dropdown-item:active {
@@ -128,7 +130,7 @@ Couleur des éléments de navigations :
 }
 
 .card {
-    border-radius: 20px;
+    border-radius: 100px;
     transition:transform 0.6s;
 }
 
@@ -138,13 +140,13 @@ Couleur des éléments de navigations :
 }
 
 .card-body {
-    box-shadow: 6px 8px 14px rgba(0, 0, 0, 1);
-    border-radius: 20px;
+    box-shadow: -14px -8px 12px rgba(0, 0, 0, 1);
+    border-radius: 100px;
 }
 
 .btn {
-    background-color: white;
-    box-shadow: 2px 4px 10px rgba(0, 0, 0, 1);
+    background-image: linear-gradient(110deg, rgba(0, 0, 0, 0.9)60%, rgba(255, 255, 255, 1));
+    box-shadow: -6px -4px 10px rgba(0, 0, 0, 1);
 }
 
 @media screen and (max-width: 800px) {
