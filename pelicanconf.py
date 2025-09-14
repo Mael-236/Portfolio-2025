@@ -15,9 +15,9 @@ from datetime import datetime
 # ----------------------------------------
 # Cette section contient les variables générales associé au site/portefolio.
 
-SITENAME = 'Portfolio BTS SIO SLAM'
+SITENAME = 'Portfolio BTS SIO - Mael'
 SITESUBTITLE = "Mon parcours de formation"
-AUTHOR = 'John DOE'
+AUTHOR = 'Mael Rieu'
 SITEURL = "" # Est surchargé par l'url du serveur dans le fichier publishconf.py
 TIMEZONE = 'Europe/Rome'
 DEFAULT_LANG = 'fr'
