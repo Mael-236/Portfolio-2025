@@ -101,7 +101,7 @@ Couleur des éléments de navigations :
 }
 
 .nav-link:hover, .dropdown-item:hover {
-    color: rgba(245, 230, 0, 1);
+    color: rgba(125, 80, 180, 1);
 }
 
 .nav-link:active {
@@ -113,6 +113,9 @@ Couleur des éléments de navigations :
     color: var(--nav-link-active);
   }
 
+.nav-item {
+    align-content: space-evenly;
+}
 
 .dropdown-item {
     font-weight: bold;
